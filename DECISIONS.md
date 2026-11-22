@@ -72,6 +72,6 @@ Dated log of the choices made while turning the private gifting pipeline into a 
   is right, but it also meant the data that triggered this failure was gone and had to be reconstructed.
 
 ## Questions left for Jack (none blocks the site)
-1. Domain: `collabcupid.com` and `creatorcombine.com` are owned and parked; `creatorprograms.org` is unregistered. Which?
+1. Answered 2026-11-22: the site is at `programs.collabcupid.com`. (`creatorcombine.com` is owned and still parked.)
 2. Should the house's own program appear in the directory? It qualifies only if it has a public application page.
 3. Is a paid sponsor wanted at all? It means leaving GitHub Pages.

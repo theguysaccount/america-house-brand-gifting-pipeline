@@ -4,7 +4,7 @@ Machine-driven: nothing here is posted, sent or bought by anyone. The site is li
 distribution runs through search.
 
 ## What is live
-- https://theguysaccount.github.io/america-house-brand-gifting-pipeline/ (GitHub Pages, built by Actions).
+- https://programs.collabcupid.com/ (GitHub Pages, built by Actions; the github.io address redirects to it).
 - Sitemap, robots.txt, canonical URLs, structured data (WebSite + SearchAction, CollectionPage + ItemList, Article, Dataset,
   BreadcrumbList), Open Graph cards for every page, an Atom feed of weekly changes.
 - IndexNow key published; the deploy workflow submits every URL after each deploy.
@@ -45,4 +45,4 @@ A list page exists only while it has at least 8 verified listings, so there are 
   entry; day 14 compare outbound clicks per category (needs analytics) and add candidates in the best category.
 
 ## Custom domain
-Not needed to launch. Exact DNS records and the one setting to change are in OPERATIONS.md, key 1.
+Done on 2026-11-22: `programs.collabcupid.com`. How it is set, and how to move it, is in OPERATIONS.md, key 1.

@@ -1,9 +1,9 @@
-# STATE (2026-11-10)
+# STATE (2026-11-22)
 
-**Live:** https://theguysaccount.github.io/america-house-brand-gifting-pipeline/ (indexed; no public original existed).
+**Live:** https://programs.collabcupid.com/ (indexed; no public original existed). The github.io address redirects to it.
 
 ## Works
-- Public directory of 730 open brand programs from 716 brands, each read from the brand's own page on 2026-11-10.
+- Public directory of 726 open brand programs from 712 brands, each read from the brand's own page on 2026-11-22.
 - Search and filters (category, kind, how you apply, what the page mentions, where the store ships), shareable search links.
 - List pages by category, kind of program, application platform, country and perk; six guides; weekly change log and feed;
   CSV/JSON downloads (CC0); embeddable widget.
@@ -22,4 +22,4 @@
 ## Not done
 - No analytics yet (needs a GoatCounter account), so the activation metric is not being counted.
 - No new-brand discovery in the weekly job: it re-checks what is listed and whatever is in `data/candidates.txt`.
-- No custom domain. Sponsor slot is off.
+- Sponsor slot is off.

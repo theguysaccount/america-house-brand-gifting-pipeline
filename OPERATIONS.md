@@ -1,7 +1,8 @@
 # OPERATIONS
 
 Everything runs on GitHub Actions in `theguysaccount/america-house-brand-gifting-pipeline`. No human has a job here.
-Live site: https://theguysaccount.github.io/america-house-brand-gifting-pipeline/ (indexed).
+Live site: https://programs.collabcupid.com/ (indexed; on its own name since 2026-11-22). The old address,
+https://theguysaccount.github.io/america-house-brand-gifting-pipeline/, redirects to it.
 
 ## Automated jobs
 
@@ -59,12 +60,21 @@ scheduled runs of both workflows started about eight hours after their schedules
 
 None is needed for the site to work.
 
-### 1. Custom domain
-Candidates, checked 2026-11-10: **`collabcupid.com`** (owned at Namecheap since 2020, auto-renew on, parked) and
-**`creatorcombine.com`** (owned, auto-renew on, parked). Unregistered: `creatorprograms.org`,
+### 1. Custom domain (done 2026-11-22; these steps move it again)
+Current state, checked 2026-11-22: the site is at **`programs.collabcupid.com`**. `collabcupid.com` is at Namecheap
+(nameservers `dns1/dns2.registrar-servers.com`) with `CNAME  programs  →  theguysaccount.github.io.` This
+repository's Pages custom domain is `programs.collabcupid.com` with the certificate approved and HTTPS enforced, and
+the repository variable `SITE_URL` is `https://programs.collabcupid.com`. The Pages custom domain and `SITE_URL`
+must always name the same address: a build for any other address publishes pages whose stylesheet and links point
+elsewhere.
+
+Other names, checked 2026-11-10: `creatorcombine.com` (owned, parked). Unregistered: `creatorprograms.org`,
 `creatorprogramdirectory.com` (buying needs Jack's OK). `creatorships.org` is owned but already serves another site.
 
-1. Namecheap → Domain List → the domain → Advanced DNS. Remove the parking records, then add:
+To move the site to another name:
+
+1. Namecheap → Domain List → the domain → Advanced DNS. For a subdomain add `CNAME` `<name>` → `theguysaccount.github.io.`
+   For a bare domain remove the parking records, then add:
    - `A` `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (four records)
    - `CNAME` `www` → `theguysaccount.github.io.`
 2. GitHub → repository Settings → Pages → Custom domain → enter the domain → Save. Wait for the certificate, then tick

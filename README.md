@@ -1,6 +1,6 @@
 # Creator Program Directory
 
-**Live:** https://theguysaccount.github.io/america-house-brand-gifting-pipeline/
+**Live:** https://programs.collabcupid.com/
 
 A free, public directory of the ambassador, creator, affiliate and gifting application pages that brands publish on their
 own websites. Every listing links to the brand's own page and shows the date a crawler last read it. Creators apply
