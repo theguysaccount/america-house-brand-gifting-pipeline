@@ -1,3 +1,32 @@
 {
- "dropped": []
+ "dropped": [
+  {
+   "brand": "Protein Guru1",
+   "dropped_at": "2026-11-22",
+   "note": "redirects to another site",
+   "reason": "moved",
+   "url": "https://proteinguru1.com/pages/protein-guru1-affiliate-program"
+  },
+  {
+   "brand": "Remix Snacks",
+   "dropped_at": "2026-11-22",
+   "note": "page names a program but shows no way to apply",
+   "reason": "not_program",
+   "url": "https://remixsnacks.ca/pages/ambassador"
+  },
+  {
+   "brand": "Sea Witch Botanicals",
+   "dropped_at": "2026-11-22",
+   "note": "page names a program but shows no way to apply",
+   "reason": "not_program",
+   "url": "https://www.seawitchbotanicals.com/pages/affiliates"
+  },
+  {
+   "brand": "Sue Bee Honey",
+   "dropped_at": "2026-11-22",
+   "note": "page names a program but shows no way to apply",
+   "reason": "not_program",
+   "url": "https://shop.siouxhoney.com/pages/collab"
+  }
+ ]
 }

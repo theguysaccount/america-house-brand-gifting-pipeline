@@ -15,6 +15,31 @@
    "launch": false,
    "listed": 747,
    "removed": []
+  },
+  {
+   "added": [],
+   "checked": 747,
+   "date": "2026-11-22T08:19:01Z",
+   "launch": false,
+   "listed": 743,
+   "removed": [
+    {
+     "brand": "Sue Bee Honey",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Protein Guru1",
+     "reason": "moved"
+    },
+    {
+     "brand": "Remix Snacks",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Sea Witch Botanicals",
+     "reason": "not_program"
+    }
+   ]
   }
  ]
 }

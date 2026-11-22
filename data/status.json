@@ -1,16 +1,19 @@
 {
- "last_run": "2026-11-10T08:46:38Z",
- "last_success": "2026-11-10T08:46:38Z",
+ "last_run": "2026-11-22T08:19:01Z",
+ "last_success": "2026-11-22T08:19:01Z",
  "last_summary": {
   "added": 0,
-  "checked": 40,
-  "listed": 747,
-  "removed": 0,
-  "requests": 79,
+  "checked": 747,
+  "listed": 743,
+  "removed": 4,
+  "requests": 1482,
   "results": {
-   "live": 40
+   "blocked": 2,
+   "live": 741,
+   "moved": 1,
+   "not_program": 3
   },
-  "seconds": 37,
+  "seconds": 723,
   "unfinished": 0
  }
 }
