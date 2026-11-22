@@ -60,6 +60,11 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Before the crawl: the tests use made-up data, so a broken rule or check stops the run here
+      # instead of after an hour spent reading brand sites.
+      - name: Tests
+        run: python3 -m unittest discover -s tests -t .
+
       - name: Re-check listings on the public web (robots.txt obeyed, one page per site)
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)
         env:
@@ -67,9 +72,6 @@ jobs:
         run: |
           case "$LIMIT" in ''|*[!0-9]*) LIMIT_ARG="" ;; *) LIMIT_ARG="--limit $LIMIT" ;; esac
           python3 -m directory.verify ${{ inputs.all && '--all' || '' }} $LIMIT_ARG --max-seconds 3000
-
-      - name: Tests
-        run: python3 -m unittest discover -s tests -t .
 
       - name: Build the site
         run: python3 -m directory.build --site _site
@@ -124,6 +126,17 @@ jobs:
           name: urls
           path: _site/urls.txt
           retention-days: 7
+
+      # A run that fails after the crawl commits nothing, so its results would be lost and the failure
+      # could not be reproduced. Keep them for two weeks: download the artifact, put it in data/, and
+      # run the failing step locally.
+      - name: Keep the crawl results of a failed run
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: data-of-failed-run
+          path: data
+          retention-days: 14
 
   deploy:
     needs: build

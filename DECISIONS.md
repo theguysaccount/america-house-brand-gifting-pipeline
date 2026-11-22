@@ -55,6 +55,22 @@ Dated log of the choices made while turning the private gifting pipeline into a 
 - Suggestions from strangers are not auto-listed. A page that copies a brand and adds a form would pass a naive check and
   hurt users. The queue file `data/candidates.txt` is fed by a reviewer or a scheduled Claude routine (OPERATIONS.md, key 4).
 
+## 2026-11-22: the browser check judges the finder by its own rule
+- **What happened.** The scheduled runs of 17 and 20 November crawled every listing, then stopped at the browser check
+  and published nothing. The site was fine; the check was wrong. It read a results list up to the first `</ul>`, which
+  is the end of the first card's chips, so it only ever saw one card. It passed at launch because the brand it sampled
+  (the middle listing) had a word no other brand shared. Two listings left the directory, the middle moved to a candle
+  brand, "Candle" matched 51 listings, and the check failed.
+- **The check now** reads cards with an HTML parser and compares the browser with the finder's own matching rule: the
+  count line, every card id on the first page in order, and whether "Show more" is offered. It runs searches taken
+  from three listings spread through the data, one multi-word search and one category word, so one match, a few and
+  several pages are all exercised on every run. Nothing in it depends on which brands are listed.
+- **Tests run the check in Chrome** on the synthetic directory, at a project path and at a domain root, and prove it
+  fails when the search is broken. A check that cannot fail for the right reason is worth as little as one that fails
+  for the wrong one.
+- **A failed run keeps its crawl results** as a two-week artifact. Nothing is committed when a later step fails, which
+  is right, but it also meant the data that triggered this failure was gone and had to be reconstructed.
+
 ## Questions left for Jack (none blocks the site)
 1. Domain: `collabcupid.com` and `creatorcombine.com` are owned and parked; `creatorprograms.org` is unregistered. Which?
 2. Should the house's own program appear in the directory? It qualifies only if it has a public application page.

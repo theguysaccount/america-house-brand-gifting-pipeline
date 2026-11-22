@@ -7,7 +7,7 @@ Live site: https://theguysaccount.github.io/america-house-brand-gifting-pipeline
 
 | Workflow | When (UTC) | What it does | How it fails safely |
 |---|---|---|---|
-| **Verify and deploy** `refresh.yml` | Tue 05:23 and Fri 05:37; every push to `main`; by hand | On schedule or by hand: `directory.verify` re-reads every listed page whose last check is 5+ days old (robots.txt first, one page per site, about 2.5 requests a second overall), plus anything in `data/candidates.txt`. Then: tests, build, share cards, guard, headless-Chrome check of the search, commit `data/`, deploy to Pages, check the live site, ping IndexNow. A push skips the crawl and just rebuilds. | The second weekly slot is a no-op unless GitHub skipped the first (work is chosen by age, not by day). A page that cannot be read keeps its older "verified" date for one more run, then is hidden until it can be read. A run that would remove more than 40% of listings, or leave fewer than 50, **writes nothing and fails**. Any failed step before "deploy" leaves the last good site live. IndexNow failures are ignored. |
+| **Verify and deploy** `refresh.yml` | Tue 05:23 and Fri 05:37; every push to `main`; by hand | Tests first, on made-up data, so a broken rule stops the run before any brand site is read. Then, on schedule or by hand: `directory.verify` re-reads every listed page whose last check is 5+ days old (robots.txt first, one page per site, about 2.5 requests a second overall), plus anything in `data/candidates.txt`. Then: build, share cards, guard, headless-Chrome check of the search, commit `data/`, deploy to Pages, check the live site, ping IndexNow. A push skips the crawl and just rebuilds. | The second weekly slot is a no-op unless GitHub skipped the first (work is chosen by age, not by day). A page that cannot be read keeps its older "verified" date for one more run, then is hidden until it can be read. A run that would remove more than 40% of listings, or leave fewer than 50, **writes nothing and fails**. Any failed step before "deploy" leaves the last good site live. IndexNow failures are ignored. |
 | **Weekly self-test** `selftest.yml` | Thu 07:41; by hand | Runs the tests. Fetches every URL in the live sitemap plus the downloads, feed, share image and key file. Checks each page carries its as-of date and that the listings were verified within 16 days. If they are stale it starts **Verify and deploy**. Runs the keep-alive. | Read-only against this site only. It never touches a brand's site. A failure emails the repository owner; the site is unchanged. |
 | **Tests** `test.yml` | Pull requests, pushes to other branches | Tests on Python 3.9 and 3.12, build, guard, browser check. | Never deploys. |
 
@@ -27,7 +27,10 @@ scheduled runs of both workflows started about eight hours after their schedules
   - *Re-check listings* says `REFUSING to write`: the run would have removed too much. Usually the runner's network or a
     site-wide block. Re-run it. If it repeats, look at `results` in the log to see which outcome spiked.
   - *Guard* lists each problem (missing page, broken link, a field that should not be public).
-  - *Browser check* means the search page did not render what the data says.
+  - *Browser check* means the search page did not render what the finder's own rule says it must: the count line,
+    the cards on the first page, or the "Show more" button. Each message names the search and what differed.
+  - Any failure after the crawl: nothing was committed, so the next run crawls again. The failed run's crawl results
+    are kept for 14 days as the artifact `data-of-failed-run`; put them in `data/` to reproduce the failure locally.
   - *Deploy* timed out: GitHub Pages sometimes stalls while taking in a build. The job offers the same build a second
     time before failing, and the previous site stays live either way. If both attempts fail, re-run the failed job.
 - **`data/status.json`**: `last_success`, and `last_summary` with the count of each outcome
