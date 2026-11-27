@@ -40,6 +40,35 @@
      "reason": "not_program"
     }
    ]
+  },
+  {
+   "added": [],
+   "checked": 743,
+   "date": "2026-11-27T15:31:38Z",
+   "launch": false,
+   "listed": 738,
+   "removed": [
+    {
+     "brand": "PureCandle",
+     "reason": "blocked"
+    },
+    {
+     "brand": "wellnessfuerdraussen",
+     "reason": "blocked"
+    },
+    {
+     "brand": "ZestLytes",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Havenpoint Candle Company",
+     "reason": "gone"
+    },
+    {
+     "brand": "The Twisted Willows Candle Co",
+     "reason": "moved"
+    }
+   ]
   }
  ]
 }

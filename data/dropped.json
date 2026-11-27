@@ -27,6 +27,27 @@
    "note": "page names a program but shows no way to apply",
    "reason": "not_program",
    "url": "https://shop.siouxhoney.com/pages/collab"
+  },
+  {
+   "brand": "Havenpoint Candle Company",
+   "dropped_at": "2026-11-27",
+   "note": "HTTP 404",
+   "reason": "gone",
+   "url": "https://www.havenpointcandleco.com/pages/collab"
+  },
+  {
+   "brand": "The Twisted Willows Candle Co",
+   "dropped_at": "2026-11-27",
+   "note": "redirects to another site",
+   "reason": "moved",
+   "url": "https://thetwistedwillowscandleco.com/pages/collab"
+  },
+  {
+   "brand": "ZestLytes",
+   "dropped_at": "2026-11-27",
+   "note": "a general contact page",
+   "reason": "not_program",
+   "url": "https://drinkzestlytes.com/pages/ambassador-program"
   }
  ]
 }
