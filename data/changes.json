@@ -69,6 +69,47 @@
      "reason": "moved"
     }
    ]
+  },
+  {
+   "added": [],
+   "checked": 740,
+   "date": "2026-12-04T14:04:29Z",
+   "launch": false,
+   "listed": 731,
+   "removed": [
+    {
+     "brand": "Culture Pop",
+     "reason": "gone"
+    },
+    {
+     "brand": "climbOn Performance Skincare",
+     "reason": "error"
+    },
+    {
+     "brand": "Derma Glow Skincare",
+     "reason": "robots"
+    },
+    {
+     "brand": "EcoWise Wellness",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Free Fast Food",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Elan Skincare",
+     "reason": "blocked"
+    },
+    {
+     "brand": "The Roosevelts Candle Co.",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Her Wellness Shop",
+     "reason": "not_program"
+    }
+   ]
   }
  ]
 }

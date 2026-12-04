@@ -48,6 +48,48 @@
    "note": "a general contact page",
    "reason": "not_program",
    "url": "https://drinkzestlytes.com/pages/ambassador-program"
+  },
+  {
+   "brand": "Culture Pop",
+   "dropped_at": "2026-12-04",
+   "note": "HTTP 404",
+   "reason": "gone",
+   "url": "https://drinkculturepop.com/pages/brand-ambassador-page"
+  },
+  {
+   "brand": "Derma Glow Skincare",
+   "dropped_at": "2026-12-04",
+   "note": "https://dermaglowskincare.co.uk/pages/affliate-program",
+   "reason": "robots",
+   "url": "https://dermaglowskincare.co.uk/pages/affliate-program"
+  },
+  {
+   "brand": "EcoWise Wellness",
+   "dropped_at": "2026-12-04",
+   "note": "address and headline do not name a creator, ambassador, affiliate or gifting program",
+   "reason": "not_program",
+   "url": "https://ecowisevitamins.com/pages/collab"
+  },
+  {
+   "brand": "Free Fast Food",
+   "dropped_at": "2026-12-04",
+   "note": "store is password-protected or not open",
+   "reason": "not_program",
+   "url": "https://freefast.food/pages/collabs"
+  },
+  {
+   "brand": "Her Wellness Shop",
+   "dropped_at": "2026-12-04",
+   "note": "page names a program but shows no way to apply",
+   "reason": "not_program",
+   "url": "https://herwellnessshop.com/pages/ambassador"
+  },
+  {
+   "brand": "The Roosevelts Candle Co.",
+   "dropped_at": "2026-12-04",
+   "note": "page names a program but shows no way to apply",
+   "reason": "not_program",
+   "url": "https://www.therooseveltscandleco.com/pages/affiliate-signup"
   }
  ]
 }

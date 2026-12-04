@@ -1,21 +1,21 @@
 {
- "last_run": "2026-11-27T15:31:38Z",
- "last_success": "2026-11-27T15:31:38Z",
+ "last_run": "2026-12-04T14:04:29Z",
+ "last_success": "2026-12-04T14:04:29Z",
  "last_summary": {
   "added": 0,
-  "checked": 743,
-  "listed": 738,
-  "removed": 5,
-  "requests": 1474,
+  "checked": 740,
+  "listed": 731,
+  "removed": 8,
+  "requests": 1467,
   "results": {
-   "blocked": 3,
+   "blocked": 2,
    "error": 1,
    "gone": 1,
-   "live": 736,
-   "moved": 1,
-   "not_program": 1
+   "live": 731,
+   "not_program": 4,
+   "robots": 1
   },
-  "seconds": 723,
+  "seconds": 717,
   "unfinished": 0
  }
 }
