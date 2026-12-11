@@ -90,6 +90,41 @@
    "note": "page names a program but shows no way to apply",
    "reason": "not_program",
    "url": "https://www.therooseveltscandleco.com/pages/affiliate-signup"
+  },
+  {
+   "brand": "Dr Tanya Skincare UAE",
+   "dropped_at": "2026-12-11",
+   "note": "page names a program but shows no way to apply",
+   "reason": "not_program",
+   "url": "https://drtanyaskincare.me/pages/collab"
+  },
+  {
+   "brand": "ElevenLabs - Super Greens & Plant Protein Australia",
+   "dropped_at": "2026-12-11",
+   "note": "address and headline do not name a creator, ambassador, affiliate or gifting program",
+   "reason": "not_program",
+   "url": "https://elevenlabs.com.au/pages/affiliate-program"
+  },
+  {
+   "brand": "Kokoro Tea",
+   "dropped_at": "2026-12-11",
+   "note": "address and headline do not name a creator, ambassador, affiliate or gifting program",
+   "reason": "not_program",
+   "url": "https://kokoroteaps.com/pages/partnerships-collaborations"
+  },
+  {
+   "brand": "MegaFood",
+   "dropped_at": "2026-12-11",
+   "note": "HTTP 404",
+   "reason": "gone",
+   "url": "https://megafood.com/pages/affiliate-program"
+  },
+  {
+   "brand": "Oasis Candles Inc.",
+   "dropped_at": "2026-12-11",
+   "note": "HTTP 404",
+   "reason": "gone",
+   "url": "https://oasiscandles.ca/pages/collab"
   }
  ]
 }

@@ -110,6 +110,35 @@
      "reason": "not_program"
     }
    ]
+  },
+  {
+   "added": [],
+   "checked": 734,
+   "date": "2026-12-11T22:19:54Z",
+   "launch": false,
+   "listed": 727,
+   "removed": [
+    {
+     "brand": "Kokoro Tea",
+     "reason": "not_program"
+    },
+    {
+     "brand": "ElevenLabs - Super Greens & Plant Protein Australia",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Oasis Candles Inc.",
+     "reason": "gone"
+    },
+    {
+     "brand": "Dr Tanya Skincare UAE",
+     "reason": "not_program"
+    },
+    {
+     "brand": "MegaFood",
+     "reason": "gone"
+    }
+   ]
   }
  ]
 }
