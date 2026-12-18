@@ -125,6 +125,55 @@
    "note": "HTTP 404",
    "reason": "gone",
    "url": "https://oasiscandles.ca/pages/collab"
+  },
+  {
+   "brand": "AusCleanBrands | Clean Skincare and Beauty",
+   "dropped_at": "2026-12-18",
+   "note": "redirects to another site",
+   "reason": "moved",
+   "url": "https://jadecleanbrands.com/pages/affiliate-program"
+  },
+  {
+   "brand": "CandleCrushByFrankie",
+   "dropped_at": "2026-12-18",
+   "note": "store is password-protected or not open",
+   "reason": "not_program",
+   "url": "https://candlecrushbyfrankie.com/pages/collab"
+  },
+  {
+   "brand": "JVT Wellness",
+   "dropped_at": "2026-12-18",
+   "note": "HTTP 404",
+   "reason": "gone",
+   "url": "https://jvtwellness.com/pages/lahde-mukaan-affiliate-ohjelmaan"
+  },
+  {
+   "brand": "JVT Wellness",
+   "dropped_at": "2026-12-18",
+   "note": "HTTP 404",
+   "reason": "gone",
+   "url": "https://jvtwellness.fi/pages/lahde-mukaan-affiliate-ohjelmaan"
+  },
+  {
+   "brand": "JVT Wellness",
+   "dropped_at": "2026-12-18",
+   "note": "HTTP 404",
+   "reason": "gone",
+   "url": "https://jvtwellness.se/pages/affiliate"
+  },
+  {
+   "brand": "R102 Wellness",
+   "dropped_at": "2026-12-18",
+   "note": "page names a program but shows no way to apply",
+   "reason": "not_program",
+   "url": "https://r102wellness.com/pages/become-an-r102-wellness-ambassador"
+  },
+  {
+   "brand": "Smells",
+   "dropped_at": "2026-12-18",
+   "note": "store is password-protected or not open",
+   "reason": "not_program",
+   "url": "https://smellscandle.com/pages/ambassadors"
   }
  ]
 }

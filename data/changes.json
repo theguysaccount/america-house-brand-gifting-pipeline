@@ -139,6 +139,43 @@
      "reason": "gone"
     }
    ]
+  },
+  {
+   "added": [],
+   "checked": 729,
+   "date": "2026-12-18T11:35:11Z",
+   "launch": false,
+   "listed": 720,
+   "removed": [
+    {
+     "brand": "AusCleanBrands | Clean Skincare and Beauty",
+     "reason": "moved"
+    },
+    {
+     "brand": "JVT Wellness",
+     "reason": "gone"
+    },
+    {
+     "brand": "JVT Wellness",
+     "reason": "gone"
+    },
+    {
+     "brand": "R102 Wellness",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Smells",
+     "reason": "not_program"
+    },
+    {
+     "brand": "CandleCrushByFrankie",
+     "reason": "not_program"
+    },
+    {
+     "brand": "JVT Wellness",
+     "reason": "gone"
+    }
+   ]
   }
  ]
 }
