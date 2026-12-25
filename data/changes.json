@@ -176,6 +176,55 @@
      "reason": "gone"
     }
    ]
+  },
+  {
+   "added": [],
+   "checked": 722,
+   "date": "2026-12-25T12:33:47Z",
+   "launch": false,
+   "listed": 710,
+   "removed": [
+    {
+     "brand": "Vacay",
+     "reason": "blocked"
+    },
+    {
+     "brand": "TOPIC Skincare",
+     "reason": "robots"
+    },
+    {
+     "brand": "SNACK'D",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Don't Worry US",
+     "reason": "not_program"
+    },
+    {
+     "brand": "Irresistible Naturals Skincare",
+     "reason": "not_program"
+    },
+    {
+     "brand": "RACROVET SKINCARE",
+     "reason": "robots"
+    },
+    {
+     "brand": "Verena Street Coffee Co.",
+     "reason": "gone"
+    },
+    {
+     "brand": "Natara",
+     "reason": "robots"
+    },
+    {
+     "brand": "Brown Skin Girl BSG Skincare",
+     "reason": "robots"
+    },
+    {
+     "brand": "Natara",
+     "reason": "robots"
+    }
+   ]
   }
  ]
 }
